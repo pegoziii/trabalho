@@ -1,50 +1,122 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Camisas Masculinas</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
 </head>
 <body>
-  <header>
-    <div class="logo">
-        <span class="logo-icon">👕</span> 
-      </div>
-    <nav>
-      <ul>
-        <li><a href="#">Página 1</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main class="container">
-    <section class="produto">
-      
+<header>
+    <h1>Formulários</h1>
+</header>
 
-        <div class="descricao">
-            <h1>Camisa Masculina Azul Clássica</h1>
-            <p>Camisa social elegante, ideal para ambientes formais e informais. Confortável, feita com algodão de alta qualidade.</p>
-            <p><span class="preco-antigo">R$ 129,90</span> <span class="preco">R$ 89,90</span> <span class="desconto">30% OFF</span></p>
-            <ol>
-              <li>Cor: Azul Marinho</li>
-              <li>Tecido: 100% Algodão</li>
-              <li>Tamanhos disponíveis: P, M, G, GG</li>
-            </ol>
-            
-            <button class="botao-comprar">Comprar agora</button>
-          </div>
+<main>
+    <form>
+        <fieldset>
+            <legend>Informações pessoais</legend>
 
-       
-      <div class="imagem-extra">
-        <img src="./imagem/-00847217-PhotoRoom_16cad764-0dcd-4b18-a874-67d178a72ede.webp" alt="Camisa dobrada">
-      </div>
-    </section>
-  </main>
+            <div>
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+            </div>
 
-  <footer>
-    <p> 2025 - Loja de Camisas.</p>
-  </footer>
-</body>
-</html>
+<div>
+    <label for="cpf">CPF:</label>
+    <input type="number" id="cpf" placeholder="Digite seu e-mail" required min="10000000000" max="999999999999">
+</div>
+
+<div>
+    <label for="senha">Senha:</label>
+    <input type="password" id="senha" placeholder="Digite uma senha">
+</div>
+
+	<div>
+    <label for="foto">Foto de Perfil:</label>
+    <input type="file" id="foto" accept=".jpg,.jpeg,.png,.svg">
+</div>
+
+<div>
+    <label for="nascimento">Data de nascimento:</label>
+    <input type="date" id="nascimento" max="2007-10-22">
+</div>
+
+        </fieldset>
+
+
+<fieldset>
+    <legend>Gostos pessoais / Tamanhos</legend>
+
+    <div>
+        <label for="cor-preferida">Cor preferida:</label>
+        <input type="color" id="cor-preferida">
+    </div>
+
+    <h2>Selecione seu estilo musical favorito:</h2>
+
+ <div>
+    <input type="checkbox" id="funk">
+    <label for="funk">Funk</label>
+</div>
+
+<div>
+    <input type="checkbox" id="piseiro">
+    <label for="piseiro">Piseiro</label>
+</div>
+
+<div>
+    <input type="checkbox" id="rock">
+    <label for="rock">Rock</label>
+</div>
+
+<div>
+    <input type="checkbox" id="sertanejo">
+    <label for="sertanejo">Sertanejo</label>
+</div>
+
+
+<div>
+    <h2>Selecione sua preferência:</h2>
+
+    <div>
+        <input type="radio" id="doce" name="preferencia">
+        <label for="doce">Doce</label>
+    </div>
+
+    <div>
+        <input type="radio" id="salgado" name="preferencia">
+        <label for="salgado">Salgado</label>
+    </div>
+
+    <div>
+        <input type="radio" id="ambos" name="preferencia">
+        <label for="ambos">Ambos</label>
+    </div>
+</div>
+
+
+<div>
+    <label for="tamanho">Selecione o tamanho de camiseta:</label>
+    <select name="tamanho" id="tamanho">
+        <option disabled selected>Selecione...</option>
+        <option value="PP">PP</option>
+        <option value="P">P</option>
+        <option value="M">M</option>
+        <option value="G">G</option>
+        <option value="GG">GG</option>
+        <option value="XG">XG</option>
+        <option value="XGG">XGG</option>
+    </select>
+</div>
+
+<div>
+    <label for="descricao">Fale mais sobre você:</label>
+    <textarea name="descricao" id="descricao" placeholder="fale sobre voce" cols="30" rows="10"></textarea>
+</div>
+</fieldset>
+
+
+
+<button>enviar</button>
+    </form>
+</main>
